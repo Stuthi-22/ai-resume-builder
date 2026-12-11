@@ -1,48 +1,32 @@
-\# AI Resume Builder
-
-
+# AI Resume Builder
 
 A web app that helps students build a professional resume. Fill in your details, let AI write your professional summary, preview the resume live, and download it as a PDF.
 
+## Features
 
+- Form for contact details, skills, education, projects and experience
 
-\## Features
+- Live resume preview that updates as you type
 
+- AI-generated professional summary using the Gemini API
 
+- One-click PDF download
 
-\- Form for contact details, skills, education, projects and experience
+## Tech Stack
 
-\- Live resume preview that updates as you type
+- Python
 
-\- AI-generated professional summary using the Gemini API
+- Streamlit (web interface)
 
-\- One-click PDF download
+- Google Gemini API (AI summary)
 
+- fpdf2 (PDF generation)
 
+- python-dotenv (secure API key handling)
 
-\## Tech Stack
+## How to Run Locally
 
-
-
-\- Python
-
-\- Streamlit (web interface)
-
-\- Google Gemini API (AI summary)
-
-\- fpdf2 (PDF generation)
-
-\- python-dotenv (secure API key handling)
-
-
-
-\## How to Run Locally
-
-
-
-1\. Clone the repository:
-
-
+1. Clone the repository:
 
 ```
 
@@ -52,11 +36,7 @@ cd ai-resume-builder
 
 ```
 
-
-
-2\. Create and activate a virtual environment:
-
-
+2. Create and activate a virtual environment:
 
 ```
 
@@ -66,11 +46,7 @@ venv\\Scripts\\activate
 
 ```
 
-
-
-3\. Install the dependencies:
-
-
+3. Install the dependencies:
 
 ```
 
@@ -78,23 +54,15 @@ python -m pip install streamlit google-genai python-dotenv fpdf2
 
 ```
 
-
-
-4\. Get a free API key from Google AI Studio (https://aistudio.google.com/apikey) and create a file named `.env` in the project folder with this line:
-
-
+4. Get a free API key from Google AI Studio (https://aistudio.google.com/apikey) and create a file named `.env` in the project folder with this line:
 
 ```
 
-GEMINI\_API\_KEY=your\_api\_key\_here
+GEMINI_API_KEY=your_api_key_here
 
 ```
 
-
-
-5\. Run the app:
-
-
+5. Run the app:
 
 ```
 
@@ -102,37 +70,23 @@ python -m streamlit run app.py
 
 ```
 
-
-
 The app opens in your browser at http://localhost:8501
 
-
-
-\## Security
-
-
+## Security
 
 The API key is stored in a `.env` file, which is listed in `.gitignore` so it is never uploaded to GitHub.
 
+## Future Improvements
 
+- Job description matching with keyword suggestions
 
-\## Future Improvements
+- AI improvement of project descriptions
 
+- Multiple PDF templates
 
+- Clickable links in the PDF
 
-\- Job description matching with keyword suggestions
-
-\- AI improvement of project descriptions
-
-\- Multiple PDF templates
-
-\- Clickable links in the PDF
-
-
-
-\## Author
-
-
+## Author
 
 Dadisetti Stuthi
 
